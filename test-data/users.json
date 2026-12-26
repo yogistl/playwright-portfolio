@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "Login sukses dengan standard_user",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expectedResult": "success"
+  },
+  {
+    "scenario": "Login gagal dengan locked_out_user",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "expectedResult": "locked",
+    "errorMessage": "Epic sadface: Sorry, this user has been locked out."
+  },
+  {
+    "scenario": "Login gagal dengan password salah",
+    "username": "standard_user",
+    "password": "password_salah",
+    "expectedResult": "invalid",
+    "errorMessage": "Epic sadface: Username and password do not match any user in this service"
+  }
+]
